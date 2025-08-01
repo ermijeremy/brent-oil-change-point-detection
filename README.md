@@ -32,7 +32,7 @@ brent-oil-change-point/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/ermyjeremy/brent-oil-change-point.git
+git clone https://github.com:ermijeremy/brent-oil-change-point-detection.git
 
 
 pip install -r requirements.txt
