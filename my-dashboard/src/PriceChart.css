@@ -1,0 +1,37 @@
+.chart-container {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background-color: #1a1a1a;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .chart-container h2 {
+    margin-top: 0;
+    color: #646cff;
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+  
+  /* Customize Plotly tooltip */
+  .js-plotly-plot .hoverlayer .hovertext path {
+    fill: rgba(0, 0, 0, 0.8) !important;
+  }
+  
+  .js-plotly-plot .hoverlayer .hovertext text {
+    fill: white !important;
+  }
+
+  .loading {
+    padding: 2rem;
+    text-align: center;
+    color: #646cff;
+  }
+  
+  .error {
+    padding: 2rem;
+    text-align: center;
+    color: #ff6464;
+    background-color: #2a1a1a;
+    border-radius: 8px;
+  }

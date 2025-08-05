@@ -1,0 +1,76 @@
+.correlation-container {
+  padding: 1.5rem;
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  margin-top: 2rem;
+}
+
+.correlation-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.correlation-card {
+  background-color: #2a2a2a;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 4px solid #646cff;
+}
+
+.change-point-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.confidence-badge {
+  background-color: #646cff;
+  color: white;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  text-transform: capitalize;
+}
+
+.change-point-date {
+  color: #61dafb;
+  font-weight: bold;
+  margin: 0.5rem 0;
+}
+
+.price-movement {
+  color: #ffcc00;
+  margin-bottom: 1rem;
+}
+
+.related-events {
+  background-color: rgba(0, 0, 0, 0.2);
+  padding: 1rem;
+  border-radius: 4px;
+}
+
+.related-events ul {
+  padding-left: 1rem;
+  margin: 0.5rem 0 0 0;
+}
+
+.related-events li {
+  margin-bottom: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.related-events li:last-child {
+  margin-bottom: 0;
+}
+
+.related-events strong {
+  color: #ffffff;
+}
+
+.related-events em {
+  color: #aaaaaa;
+  font-size: 0.8rem;
+}
