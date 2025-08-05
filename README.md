@@ -20,6 +20,7 @@ brent-oil-change-point/
 │ ├── 1.0_analysis.ipynb # Exploratory analysis and log return transformation  
 │ └── 2.0_pymc3_model.ipynb # PyMC3 change point detection code  
 ├── src/  
+├── my-dashboard/
 ├── requirements.txt  
 ├── README.md  
 └── .gitignore  
